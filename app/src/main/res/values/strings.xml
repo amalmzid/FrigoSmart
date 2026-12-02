@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FrigoSmart.</string>
+    <string name="nav_accueil">Accueil</string>
+    <string name="nav_inventaire">Stock</string>
+    <string name="nav_recettes">Recettes</string>
+    <string name="nav_panier">Panier</string>
+    <string name="nav_profil">Profil</string>
+</resources>

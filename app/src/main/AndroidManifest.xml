@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FrigoSmart"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".controller.WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".controller.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".controller.AjoutProduitActivity"
+            android:exported="false"
+            android:label="Ajouter un aliment" />
+
+        <activity
+            android:name=".controller.BarcodeScannerActivity"
+            android:exported="false"
+            android:label="Scanner un code-barres" />
+
+        <activity
+            android:name=".controller.DetailRecetteActivity"
+            android:exported="false"
+            android:label="Détail de la recette" />
+
+        <activity
+            android:name=".controller.PlanningSemaineActivity"
+            android:exported="false"
+            android:label="Menu de la semaine" />
+
+        <activity
+            android:name=".controller.AiRecetteActivity"
+            android:exported="false"
+            android:label="Chef IA OpenRouter" />
+
+    </application>
+
+</manifest>

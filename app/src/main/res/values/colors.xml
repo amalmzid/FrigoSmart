@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette minimaliste & cute inspirée de nudge. -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_cream">#FFFFFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_soft_gray">#F5F6F8</color>
+
+    <color name="yellow_butter">#F5D26B</color>
+    <color name="yellow_soft">#FBE8A6</color>
+
+    <color name="pink_soft">#FDE7E7</color>
+    <color name="pink_text">#C95B5B</color>
+
+    <color name="mint_primary">#5DC292</color>
+    <color name="mint_dark">#2E8B57</color>
+    <color name="mint_soft">#E7F7EE</color>
+
+    <color name="peach_accent">#F5D26B</color>
+    <color name="peach_soft">#FBE8A6</color>
+
+    <color name="rose_alert">#C95B5B</color>
+    <color name="rose_soft">#FDE7E7</color>
+
+    <color name="lavender_diet">#7E6BC4</color>
+    <color name="lavender_soft">#F2EEFF</color>
+
+    <color name="ink_dark">#1F242D</color>
+    <color name="text_primary">#1F242D</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border_dark">#2B303A</color>
+    <color name="border_soft">#E5E7EB</color>
+    <color name="white">#FFFFFF</color>
+</resources>

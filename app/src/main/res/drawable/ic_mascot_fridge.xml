@@ -1,0 +1,91 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="210dp"
+    android:viewportWidth="180"
+    android:viewportHeight="210">
+    <!-- Toque de chef -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:pathData="M58,48 C48,46 46,30 58,26 C60,15 76,13 84,22 C92,12 110,15 112,27 C124,29 124,46 112,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:pathData="M60,48 L110,48 L110,58 L60,58 Z" />
+
+    <!-- Corps du frigo -->
+    <path
+        android:fillColor="#EEF4FA"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.8"
+        android:pathData="M54,58 L120,58 C126,58 130,62 130,68 L130,154 C130,160 126,164 120,164 L54,164 C48,164 44,160 44,154 L44,68 C44,62 48,58 54,58 Z" />
+    <!-- Séparation congélateur/frigo -->
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.2"
+        android:pathData="M44,104 L130,104" />
+    <!-- Poignées -->
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M116,74 L116,92 M116,116 L116,138" />
+
+    <!-- Yeux et sourire cute -->
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M68,78 C70,74 75,74 77,78 M93,78 C95,74 100,74 102,78" />
+    <path
+        android:fillColor="#FDE7E7"
+        android:pathData="M65,84 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0 M105,84 m-4,0 a4,2.5 0 1,0 8,0 a4,2.5 0 1,0 -8,0" />
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M80,86 C83,91 89,91 92,86" />
+
+    <!-- Petits magnets colorés sur la porte -->
+    <path
+        android:fillColor="#F5D26B"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="1.8"
+        android:pathData="M62,120 L74,120 L74,132 L62,132 Z" />
+    <path
+        android:fillColor="#FDE7E7"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="1.8"
+        android:pathData="M88,128 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path
+        android:fillColor="#5DC292"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="1.8"
+        android:pathData="M66,144 L80,144 L73,154 Z" />
+
+    <!-- Bras gauche & droit (avec spatule) -->
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,116 L28,128 L34,140" />
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M130,114 L148,96" />
+    <path
+        android:fillColor="#F5D26B"
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2"
+        android:pathData="M144,82 L156,82 L156,96 L144,96 Z" />
+
+    <!-- Jambes -->
+    <path
+        android:strokeColor="#1F242D"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M72,164 L66,192 L58,194 M102,164 L112,190 L120,192" />
+</vector>
